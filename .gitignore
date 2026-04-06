@@ -1,0 +1,29 @@
+# Power BI related
+*Backup.pbix
+*Backup*.pbix
+# Power BI temporary files
+~$*.pbix
+
+# Data files (optional, uncomment if datasets are too large for GitHub)
+# *.csv
+# *.xlsx
+# *.json
+# *.xml
+
+# Virtual environments & Python/Jupyter related
+.env
+.venv/
+env/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
